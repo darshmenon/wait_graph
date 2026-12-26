@@ -24,5 +24,12 @@ t=2: 5 blocked robot(s), 1 deadlock cycle(s)
 
 Checked on a hand-made four-robot rotation and on a 150-tick PIBT run of 14 robots on a warehouse grid, which had no deadlock cycles. It has not been run on a real deadlock from a live fleet, and it only sees 4-connected grid moves.
 
+## Install
+
+```bash
+pip install git+https://github.com/darshmenon/wait_graph
+wait_graph --help
+```
+
 ## Credits
 Inspired by PIBT (priority inheritance with backtracking, Okumura et al.) and the wider multi-agent path finding literature, and by the study of multi-robot deadlock classes (Grover, Liu, Sycara, "The Before, During, and After of Multi-Robot Deadlock", IJRR 2023). The code here is original and does not reuse theirs.
